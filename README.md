@@ -1,4 +1,4 @@
--- Part Two ---
+- Part Two ---
 As you're finishing your analysis, one of the Elves points out that the local afforestation protocols don't actually require that the trees be planted in a grid-aligned way. The resulting squares might be rotated!
 
 Your job is once again to count squares, but now, you'll need to include squares at any rotation. For example, these maps each contain one square:
