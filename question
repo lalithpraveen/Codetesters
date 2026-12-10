@@ -1,36 +1,202 @@
-Part Two ---
-It still isn't clear where the remaining damaged traces need to go, so you analyze the components on the other side of the mainboard. After some careful scrutiny (and accidentally poking yourself at least once with a particularly sharp bit of wire), you determine that the machine will only function if every trace on the board forms a single connected circuit.
+Initial state:
+###################
+#@#...#@....#@....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
 
-You'll need to deduce the shape of every damaged trace on the board so that all of the traces form a single giant closed loop. Consider again where the first example from above left off:
+After instruction 1 (right):
+###################
+#@#...#.@...#.@...#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
 
-F-7#F7
-L.....
-F..JF.
-L..7..
-F.....
-L-J#LJ
-You can repair the rest of the damaged traces to make a single closed loop like this:
+After instruction 2 (right):
+###################
+#@#...#..@..#..@..#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
 
-F-7#F7
-L7|FJ|
-FJLJFJ
-L7F7L7
-FJ|L7|
-L-J#LJ
-Printing the above mainboard would take 662985 microseconds.
+After instruction 3 (right):
+###################
+#@#...#...@.#...@.#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
 
-The larger example mainboard from above can be repaired like this:
+After instruction 4 (right):
+###################
+#@#...#....@#....@#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
 
-F7F-7F7F-7
-|||FJ||L7|
-||||FJL-J|
-|LJLJF---J
-L--7#L---7
-F--JF-7F7|
-|F7#L7||||
-|||F7|LJLJ
-|||||L---7
-LJLJL----J
-This larger mainboard would take 2663193 microseconds to print.
+After instruction 5 (down):
+###################
+#.#...#.....#....@#
+#@#.#.#.###@#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
 
-Figure out how to fully repair every damaged trace in the soft serve machine's mainboard. How many microseconds would it take to print?
+After instruction 6 (left):
+###################
+#.#...#.....#...@.#
+#@#.#.#.###@#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+
+After instruction 7 (left):
+###################
+#.#...#.....#..@..#
+#@#.#.#.###@#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+
+After instruction 8 (left):
+###################
+#.#...#.....#.@...#
+#@#.#.#.###@#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+
+After instruction 9 (left):
+###################
+#.#...#.....#@....#
+#@#.#.#.###@#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+
+After instruction 10 (down):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#@#####
+#@..#.#.#.#@#.#...#
+#.#####.#.#.#.#.#.#
+#....S#...#S#...#S#
+###################
+
+After instruction 11 (down):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#@#...#
+#@#####.#.#@#.#.#.#
+#....S#...#S#...#S#
+###################
+
+After instruction 12 (down):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#@#.#.#
+#@...S#...#@#...#S#
+###################
+
+After instruction 13 (down):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#@...S#...#@#@..#S#
+###################
+
+After instruction 14 (right):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#.@..S#...#@#.@.#S#
+###################
+
+After instruction 15 (right):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#..@.S#...#@#..@#S#
+###################
+
+After instruction 16 (up):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#@#.#@#.#
+#..@.S#...#S#...#S#
+###################
+
+After instruction 17 (up):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#@#.#@..#
+#.#####.#.#.#.#.#.#
+#..@.S#...#S#...#S#
+###################
+
+After instruction 18 (right):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#@#.#.@.#
+#.#####.#.#.#.#.#.#
+#...@S#...#S#...#S#
+###################
+
+After instruction 19 (right):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#@#.#..@#
+#.#####.#.#.#.#.#.#
+#....@#...#S#...#S#
+###################
+
+After instruction 20 (down):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#@#.#.#@#
+#....@#...#S#...#S#
+###################
+
+After instruction 21 (down):
+###################
+#.#...#.....#.....#
+#.#.#.#.###.#.#####
+#...#.#.#.#.#.#...#
+#.#####.#.#.#.#.#.#
+#....@#...#@#...#@#
+###################
+In the second region of the example, the fewest instructions required to place all four robots in shelters is 16; one way to do this is by broadcasting the instruction sequence DDRRRRDDLLDRDRRR.
+
+In the third region of the example, the fewest instructions required to place all three robots in shelters is 34; one way to do this is by broadcasting the instruction sequence RRRLDLLDDDDRRDDRRRRUULLLUURRRRDDDD.
+
+Using broadcast mode, for each region, determine the minimum number of instructions required to move every robot in that region into its own shelter. What do you get if you multiply these values together?
