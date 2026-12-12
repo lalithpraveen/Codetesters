@@ -1,167 +1,1546 @@
-acc = acc + 1576963111
-acc = 96439996292302 - acc if acc > 48128091031971
-acc = -20218240528829 - acc
-acc = acc + 12114969411595 if acc > 3292468498447
-acc = acc + -446
-acc = acc + 2535545119375 if acc > 52074266952714
-acc = -5567726000145 - acc
-acc = -5567726000786 - acc if acc < -2988581651317
-acc = acc + 808
-acc = 60154444256612 - acc
-acc = acc + 2905187491942 if acc > 20374297796260
-acc = 63059631748727 - acc if acc > 31512255614992
-acc = 29420431389934 - acc
-acc = acc + 2095028259998 if acc > 18031218086286
-acc = 31515459650209 - acc if acc > 15695645154315
-acc = acc + -505
-acc = 13616136811717 - acc
-acc = acc + -559579726423 if acc < 9201594421251
-acc = acc + -778
-acc = 13056557082966 - acc if acc > 6489341319164
-acc = acc + 152938517414 if acc > 504263942900
-acc = acc + -369
-acc = acc + 617322605797 if acc > 770680733166
-acc = acc + -903
-acc = acc + -4894249744560 if acc > 2339647675581
-acc = -230467698691 - acc
-acc = acc + 2442778774776 if acc < -119607124849
-acc = 2212311076256 - acc if acc > 1107853299396
-acc = acc + -537
-acc = 990936925969 - acc if acc > 498142296169
-acc = acc + -7540658265 if acc < -21985345781
-acc = acc + 39765583664 if acc > 269193290452
-acc = acc + -63643445669 if acc < 128646198753
-acc = 356661670521 - acc if acc > 176826608379
-acc = -339866093 - acc
-acc = acc + 175294897167 if acc < -733158682
-acc = acc + 14014919425 if acc > 55440846721
-acc = 188969949541 - acc if acc > 94470330514
-acc = 95148792866 - acc if acc > 47562533929
-acc = 48222827440 - acc
-acc = acc + -23373551674 if acc > 24120936099
-acc = acc + 124
-acc = acc + -905260180 if acc < 8419036441
-acc = acc + -815
-acc = 23944014806 - acc if acc > 11948702449
-acc = 11776635804 - acc
-acc = acc + -1154933035 if acc < 10304876997
-acc = acc + -558
-acc = 10621702514 - acc if acc > 5330694790
-acc = 3984209733 - acc if acc > 2004999897
-acc = acc + -1637127256 if acc > 340586579
-acc = acc + 70661840 if acc > -1291473845
-acc = -823139568 - acc
-acc = acc + 21547632 if acc > -816016485
-acc = -801591968 - acc
-acc = -801592093 - acc if acc < -400796046
-acc = acc + -70921081 if acc < -270892657
-acc = -44404347 - acc if acc < -22202173
-acc = 405110607 - acc if acc > 202555303
-acc = 180352321 - acc
-acc = acc + -9546262 if acc < 46709861
-acc = acc + 12059875 if acc > 25595224
-acc = 182864621 - acc
-acc = 182864117 - acc if acc > 91432058
-acc = acc + -9402232 if acc < -31749748
-acc = acc + 656
-acc = 55458555 - acc
-acc = acc + 11900492 if acc > 18962482
-acc = acc + -6382134 if acc < -34532403
-acc = acc + -72323572 if acc > 30527451
-acc = acc + -24
-acc = -11345996 - acc
-acc = acc + -815
-acc = acc + -3890905 if acc < -10078179
-acc = acc + 1609985 if acc > 14590215
-acc = acc + 39171977 if acc < -6912829
-acc = 25543515 - acc
-acc = acc + -19798928 if acc > 12749561
-acc = acc + -224461 if acc < -634769
-acc = acc + 398
-acc = acc + -10014815 if acc > 2719420
-acc = -4493567 - acc
-acc = acc + -807800 if acc < -6251382
-acc = acc + -286
-acc = -5301027 - acc if acc < -2650513
-acc = 155494 - acc
-acc = 155315 - acc if acc > 77657
-acc = acc + 303
-acc = -2573031 - acc
-acc = acc + 10
-acc = -2573613 - acc if acc < -1286806
-acc = -1209294 - acc
-acc = acc + 28289 if acc > -1286663
-acc = -1172909 - acc
-acc = acc + 936
-acc = acc + 137705 if acc > -273351
-acc = -1034245 - acc if acc < -517122
-acc = acc + -29479 if acc < 215354
-acc = -304014 - acc
-acc = acc + 10433 if acc > 75826
-acc = acc + -23339 if acc < -168371
-acc = acc + 410717 if acc < -157884
-acc = 93537 - acc
-acc = acc + -8961 if acc < 227304
-acc = acc + -693
-acc = acc + -24995 if acc < -53373
-acc = 57990 - acc
-acc = 57103 - acc if acc < 28552
-acc = acc + -19265 if acc < 108276
-acc = 261409 - acc if acc > 130704
-acc = acc + 586
-acc = 141163 - acc if acc > 70581
-acc = acc + -5319 if acc < 9873
-acc = acc + -32768 if acc > 37813
-acc = 42253 - acc
-acc = acc + -608
-acc = 40431 - acc if acc > 20215
-acc = 23734 - acc
-acc = acc + -283
-acc = 22651 - acc
-acc = 22447 - acc if acc > 11223
-acc = acc + -395
-acc = 14227 - acc
-acc = acc + -427
-acc = 14056 - acc
-acc = acc + 471
-acc = acc + -4096 if acc > 7459
-acc = 10823 - acc if acc > 5411
-acc = 8017 - acc
-acc = acc + -413
-acc = 5483 - acc
-acc = acc + -506
-acc = acc + 1024 if acc < 1761
-acc = acc + -512 if acc > 2272
-acc = 4813 - acc
-acc = 5593 - acc if acc > 2796
-acc = acc + -964
-acc = 3644 - acc
-acc = acc + -508
-acc = 3046 - acc
-acc = acc + 943
-acc = 5115 - acc if acc > 2557
-acc = acc + -64 if acc > 2493
-acc = 5650 - acc
-acc = acc + -32 if acc > 3188
-acc = acc + -939
-acc = 4481 - acc
-acc = acc + 651
-acc = acc + 16 if acc < 2899
-acc = 6252 - acc
-acc = acc + 833
-acc = 7612 - acc
-acc = 6867 - acc if acc > 3433
-acc = acc + -483
-acc = 5580 - acc
-acc = acc + -691
-acc = acc + 4 if acc < 1943
-acc = 3844 - acc
-acc = acc + -494
-acc = acc + -2 if acc > 1405
-acc = 3225 - acc
-acc = acc + -269
-acc = 2193 - acc
-acc = acc + 1 if acc < 642
-acc = acc + 773
-acc = 3395 - acc
-acc = acc + 46
+Room "t":
+
+bQCbQbjcpskckQhDcTh
+SQrFVdjTFPmCbQmFcTh
+fdbhrMQphbSKdFrbWhb
+fvgbhChKsnbQmjhQvT2
+vCShc2KvVhdkFCbfdbf
+hKSQhBvwKfKQhbsGFjn
+fKSfbNp9GJMdPbmTQDh
+vJrFGTrjkFjrTnfhbHC
+dnQkCbwhBbDTcQsrF2K
+MhQKfbGCfmrbhWrTQhN
+bsJBscpvRJcTVvtcjhQ
+vnQfQbRkVsghNjJbWtB
+hwbhQcBhSfmtbhGjPhQ
+QNrTjcGChKhmjctjTjh
+NTgkgtkqQhdRghNTctC
+QcVSbKSQDTBKHpbhbhQ
+djBSdVSb2Q2SQsGrFcb
+ShQbKShbVWPmpmcgTcp
+bNTcPbQcPKQPQhbGchb
+
+#########.#########
+#...#.#.#.........#
+###.#.#.###########
+#...#.#...#.#.#...#
+###.#.###.#.#.#.###
+#.....#...#.....#.#
+#####.###.#.#.###.#
+#...........#.....#
+###.#.#.#.#########
+..#.#.#.#...#.#....
+#.###.#.###.#.#.###
+#.....#.#.........#
+#######.###.#.#.###
+#.........#.#.#...#
+###.#.#.#####.#.###
+#...#.#.#.....#...#
+#.#.#.#####.#.#.###
+#.#.#.....#.#.#...#
+#########.#########
+
+
+Room "V":
+
+QbCQphdcpKhQhWhQkQh
+9w9TrVQbGr2fSKQDrTn
+QSQkpNphbT29FRMstbQ
+vqpQNCKsQbshbmQS9jn
+bhNwQfKfhv2bBKdFjQh
+SQjqG2SfNcBQsJRtphB
+HTjPQRJGphfKfKQbNbf
+fbtcCbhbVvFVSNpWQb2
+Kh2b2QTjFwQHVhQShD2
+nbQhrTckTJrnbKQsPhH
+hNgTcgknDJtkpSNqbhV
+vwbQb2QhBQhSHGtFchQ
+QBh9pbQTPbwfNbskThb
+Q9JCvTgQdTqRgCQscj2
+HjP9cjrkPD2fSsCNkhb
+fbtjTcTMWMfKhKbWqkQ
+HbhbjtjcVDVNpmbfK9b
+SbpbQVbTBKfhfQdV9gQ
+bhGFjrhbPKhNnbnQhFh
+
+#########.#########
+#.....#...#...#.#.#
+#####.###.###.#.#.#
+#.....#...........#
+#.###.#####.#######
+#.#...............#
+#########.#######.#
+#.......#.#...#.#.#
+#######.#.#.#.#.###
+..#.#.#.....#.#....
+#.#.#.#.#.###.#.#.#
+#.....#.#...#.#.#.#
+#####.#.#.#####.###
+#.#.#...#.....#.#.#
+#.#.#.#.#.#.###.#.#
+#.....#.#.#...#...#
+###########.###.###
+#.............#...#
+#########.#########
+
+
+Room "g":
+
+hQpQhwdjtJhWhWhQWch
+KQS9kGPdVmTRgFcGrcQ
+9qGCbQhPbmbQ9jTcbDh
+DnQVbvcphbWhQDhDhsb
+KhT29TwfNwSbsVDGcnb
+bhTFTpHGpKHGVvFjTgV
+QhjTj2bQKfHbNcjtbhS
+fbhTcGTG2mrgTjbNghb
+fsjTcTcjJrQ9jcjCvgQ
+VQhbQbtcJbWwDcp9bhW
+NjqFRtMbqT2sPhmjQhf
+hQPD2hbtBbSsgMHTcnS
+NjT2fWg2mnbSmhbWThK
+hjkBKfSbHjCf9bQmhDn
+QcPKfQsCfbB9cTGFgRp
+QTtVfdBSbhqkTjhbVfS
+dTMKSfhShjPNtQDhKfS
+QbtMSKdMWcwdJTrQhSQ
+hjPhMh9bQDrnNTcjbNb
+
+#########.#########
+#.#...#...........#
+#.#.###############
+#.#...#.....#.....#
+#.###.###.###.#####
+#.....#.#...#...#.#
+#####.#.#.###.###.#
+#.......#.#.......#
+#.#.###.#.#.#.#.#.#
+..#.#.......#.#.#..
+#.#.#.###.###.###.#
+#.#.#...#...#...#.#
+###.#.###.#.#.#####
+#...#...#.#.#.....#
+###.#.#####.###.###
+#...#.....#...#...#
+###.#.#######.#.#.#
+#...#.......#.#.#.#
+#########.#########
+
+
+Room "9":
+
+hQcTjcTwdMWTjcjTjQh
+fbTcTtT2fbfDbdjhbhf
+KQTCbQhRrMSfhmjbSmM
+fQbfSQbHTbHPfHjTMNC
+vVmMNFVmcQfWqGhQDQf
+bSKhbQG2QhsnNjcGRTB
+KsPvRjCHPHGQdcpQbQ2
+snQhVQ9qjRkcGh9PdTV
+mTMQn9pbQ2NgQdTbhbn
+qcjQhjrTcJpvTrcjhQD
+HkgkhbtgkVNgtjbhQKS
+fSQmbhBKfvwhHhDrGFV
+fvQbhgMSfdFpbWRgQh2
+mhbtgPQPKSQRTMQsQbh
+fDknSdTj2vbmtjCsgFh
+hSmpKQbC9QhPNbQhvkC
+QMbhbQbFpQpDctgkhQS
+bTcTcGcj2QfmQfSmtbf
+hcTcjcTjGRrGhQbQ9bQ
+
+#########.#########
+#.....#.#.#.#...#.#
+#.#####.#.#.#.###.#
+#.#.#...#...#.#.#.#
+#.#.#.###.###.#.#.#
+#.#.#.#.#...#.#...#
+#.#.#.#.#.###.#.###
+#.#.........#.#.#.#
+#.#.###.#####.#.#.#
+..#.#...#.......#..
+#.#####.#.#######.#
+#.#...........#.#.#
+#.#.#.###.#.###.#.#
+#.#.#...#.#.......#
+#.#.###.#.#.#.#####
+#.#.#...#.#.#.....#
+#.###########.###.#
+#.#.......#.....#.#
+#########.#########
+
+
+Room "R":
+
+bjTkbQpDcMbDhQbhgjw
+bjcVdhfshQsMbSHcrQb
+hcTrVhSsQSfDFrnDhDb
+bCDjrBSvpKfKdbhvpsQ
+bfQbhJMDMSsnSdPDMKh
+KvjrjrwNpS9CsrcrkGP
+ShjTjwNCfHTMHTchHgQ
+NkTphVQ9r2bQHjtCKsw
+dBbRTGFChRJFrwbQbKS
+PhdnhWcGgBNcwvTjbQN
+bhMhvVhT2vgbhDjThWh
+9cgFc2hg2WRcTrcjTnh
+WcPQtPdBKbmktcTgtkn
+QbdgJwKfSbBfmkpbQmC
+QqnbKSKShbnbSfNjQKS
+QPDtMKQsCbjkV9gtwfK
+QwKSQGhfSQTPHChbhSK
+WGBShChVKDjcBvhWQhQ
+bQnhQrcnhKbjFTjFTch
+
+#########.#########
+#...#.....#.....#.#
+#.#.#####.###.###.#
+#.#.#...#...#.....#
+###.###.###.###.###
+#.#.#...#...#.....#
+#.#.###.###.#.###.#
+#...............#.#
+#######.#.#####.###
+..#.....#.....#.#..
+#.#######.#.#####.#
+#.....#...#.......#
+#####.#.#.#.#######
+#.......#.#.......#
+#####.###.#.#.#.###
+#.....#...#.#.#...#
+#.#.#.#.#####.#####
+#.#.#.#...#.......#
+#########.#########
+
+
+Room "p":
+
+QjgTjcjTcFktgtjgjgh
+hjnQtTjcgtVbfsQbQhb
+QbDbQbcTBhQbhNtjqbS
+KNBQbhCQnbQmTbhQhQB
+KbKfShrjpKfKdchKQhf
+SvFGRbhCKfKSKbtFrMS
+9phTFwhVKSvqPb2DcjP
+bFcjcFwfS9TBbQJPWbh
+hpdjTjBNBQhKscFjGbf
+wSbQCbfbrJqrGgktbhq
+KvpbFGFtcPHtpKbQbTV
+fbfbQktFCbVShmhQkc2
+K92vTVQdPDMHhsQbFwS
+NgFgj2hPdJhKhHcpQ2S
+W2WPWMQtVbhq2swsCbf
+bQbQKQbVHhQVKbSKbdP
+DktJV9cMmcwSmQfvhmh
+QbQbQbkgRhfSmQHkQmw
+bjcjcTMbNCQb9Qb9bhb
+
+#########.#########
+#.#.#.....#.#...#.#
+#.#.#.###.#.###.#.#
+#.....#...#...#.#.#
+###.#.#.#####.#.#.#
+#...#.#.#.#.#.#.#.#
+###.#.###.#.#.#.#.#
+#...#...#...#...#.#
+###########.#.###.#
+..#.#...#.......#..
+#.#.###.#.###.#.###
+#...........#.#...#
+###.#.###.###.#####
+#...#.#...#.......#
+#.#.#.#.###.#.#####
+#.#.#.#...#.#.....#
+#.###.#.###.#.###.#
+#...#.#.#...#...#.#
+#########.#########
+
+
+Room "D":
+
+bQhQTcjcjRcTgkgkgcQ
+KvGChjTjcJthKfSfscw
+KbwfQChQTMSQPQfKsCS
+fQKfQV9ChQvhWphfbSb
+SNFGcGwNVHThSQbPbqC
+KbdCbTVhKsbdFbhQT2Q
+HPQKQjVvBmQfhbmjh9h
+sTbKhjGCHMWGJMsjTcw
+HbQqgtkqJTRQmgqcCWV
+RbhBQfbQswhQhfNhQSs
+HcbSb2dcB9pmb9hdQhb
+HtpNCfvQHbHrcCWJtQb
+KQswSQWgVdRCQvPKvTP
+HbSbHQfhKfKHrTbvTbh
+mpKhVW2QnbKstcgktTM
+fSshKSbWktVhHQhQstC
+KfSQfvbQKSKdqTgpQSK
+hSmBbWTgnbQhshKmQhb
+QMbQbFh9jChjMbnvcTb
+
+#########.#########
+#.....#...........#
+#####.#############
+#...#...#.........#
+###.###.#####.###.#
+#.#.......#.....#.#
+#.#######.#.#####.#
+#.#.#.....#.....#.#
+#.#.#.###.#.#.###.#
+..#.....#...#...#..
+#.###.#.#.###.#####
+#.#...#.#...#.....#
+###.#.#.#.#.#.#.#.#
+#...#.#.#.#.#.#.#.#
+#.###.#.###.#.#.#.#
+#.#.#.#...#.#.#.#.#
+#.#.#.#.###.#.#.#.#
+#.#...#...#.#.#.#.#
+#########.#########
+
+
+Room "h":
+
+bhQTcjkTgqTjTjckjTQ
+vFpdcbSQbHkcjcwHTkw
+WjRJkTJPWMsjtQKHhbf
+hQnKhQnDPhqpNhQNjwS
+QbcPdpbfbc2fWtTcbQh
+SbhbQ9JPhtVmMQhwhQC
+mMmrTQbWkBKmtbd29wK
+sTrTcjwSKfbhmbhvTr2
+sQWTcQhQShdgRhQtjT2
+VdJcjphQNQbhQDTnDgG
+sVHjChfShCQTgMWtBHp
+SKmbmwHGCfQbQhMfhKS
+QS9QbfbQKfSmjQhBdVf
+dRpQcPhFVmrPWbh2hfK
+KfShCQhQBSWhHTh9wfh
+SfbQv29cVSscrgchKvh
+fhQFpvCb9qrjhQbhJkp
+SbTcrTVNkrTjcbHhQbK
+bQjTjTGcFgTjcTrchQM
+
+#########.#########
+#.#.#.#.........#.#
+#.#.#.###.###.###.#
+#...#.#.....#.#.#.#
+#.###.#.#.#####.#.#
+#.....#.#.#.#.#...#
+###.#####.#.#.#.###
+#...#...#.....#...#
+###.#.###.#####.###
+......#.....#......
+###.###########.#.#
+#.#.......#.#...#.#
+#.#.#######.#######
+#...#.#.#.#.#.#...#
+#.###.#.#.#.#.#.###
+#.....#...#...#.#.#
+#.#######.#.###.#.#
+#...#.............#
+#########.#########
+
+
+Room "v":
+
+bQbhkhQbWrjTjQdcjTh
+v29wfQ9VmQhDbdMWhWQ
+QKQr2fWMsbKfhSdrcrQ
+S9wbJRJbstPKHrFTjTp
+vTGCSfsTPhQSKQbDcQf
+bjt2bQfDbhvJrFGPQwQ
+QphvjgVmhfbSbdhbdFb
+Q9TkpQmrQKSHMSQsqTQ
+KQcPfhvTgFGrjGrP9jb
+VhbhFGphKQbWTcbQhWT
+h9rTcjFJqGJqQDjFPfh
+djTphbjPbdBNhHCDjrM
+KQTVfbjgt2fDTMb9gch
+hbhGJkcVSKvFgTcpSdQ
+DJTk2fdMSmThKhbhHJb
+KQDMhKfQVsjCmqRTnHw
+SbVhCKbdPQbhKQvjpfS
+fbPhFVhMQbsbstgpbKh
+hbcjcnbjrqMhPhb9QvQ
+
+#########.#########
+#.........#.......#
+#####.#####.#######
+#.#.#.#.#.#...#...#
+#.#.#.#.#.#.###.###
+#.#.#.#...#...#.#.#
+#.#.#.#.###.#.#.#.#
+#.#.......#.#...#.#
+#.#####.###.#####.#
+..#.#.......#.#....
+###.#.#.#.###.#.###
+#.#.#.#.#.....#...#
+#.#.#####.#####.###
+#...............#.#
+#########.###.#.#.#
+#.#.........#.#...#
+#.#.#.#.###########
+#...#.#.#.........#
+#########.#########
+
+
+Room "F":
+
+QbphbhTgTMQbpDTbWQb
+vTBKscTBWhKbmFhDnbf
+WbvrPQdFBbKfSdh9CfS
+9gtTwShbRnSHGrTcGFP
+WBhWFVbpfQSHTjChbhb
+QSbVhFCfHMmnQhvGFGP
+hKdnhTBfHQscJqjTkQh
+vBbdgTqRJhsQKmTQvjP
+dVDnfWBS9tMhKNjtcgp
+MSbQhfhQhqQKNthvphm
+QPQFgPbctGtFb9hbQhB
+QbhjPhktBDrpWgtJjhK
+HJphTknfKSWJPhKvbQ2
+QbvTjVQBbSfspDJtcbQ
+QhTgtRhsQbfSbQSsgkh
+HjtVbhWJcbSvhQnfSNb
+SWMSDTPhWhvTjcQKmjQ
+bhQMfDTjBQbQWQhQhDb
+bcjcnbQTrqrFrcFTjrh
+
+#########.#########
+#.......#.........#
+#######.###.#######
+#.#...#.#.....#...#
+#.#.#.#.#.#####.#.#
+#...#...#.......#.#
+#.#.#.#.#.#.#.###.#
+#.#.#.#...#.#...#.#
+#.###.#.#.#.#####.#
+....#.#.#.#.....#..
+#.#####.#.#######.#
+#...#...#.....#...#
+#.###.#.#.#########
+#...#.#.#...#.#.#.#
+#.#.#.#.#####.#.#.#
+#.#.#.#...#.#.....#
+#.#.#######.#.###.#
+#.#.#...........#.#
+#########.#########
+
+
+Room "s":
+
+bhjTwQCQbFChtcjcThQ
+ShcT2h2SQhfQshbdTcP
+SbhQVbfSKNRrGjGPQph
+N2KQ9GBmPhRTcjgTbfS
+QVN2hbSKhQmcjpSbDqB
+bvTr29VSmMscbhvnfKb
+fQTwvcBfKWJTcgTQKhQ
+sTQfbTRrBKQWQKWtFT2
+mTQKbQMQfSWPbMKvTbK
+qkpNRcTFrqRQbhKhbh9
+KfQhPQcph2hdnsrFrFb
+KhbdTckRtJgGbsjkCWh
+KQG2djnKSfmjT2bKvnb
+HCQBShknhfskCvVNhbf
+fShBQbRchKfQmwmgjRn
+hKhRQDGph2HhSQbNpKQ
+WBQrpmQ9wQmhmjtCfHn
+SNbhKSbk2hqhKb2fhvp
+vQbGnbQnNw9QvhbNThQ
+
+#########.#########
+#...#.....#.....#.#
+#.#####.###.#####.#
+#...#.....#.#.#.#.#
+#.###.#####.#.#.#.#
+#.#.#...#.#.#...#.#
+#.#.#.###.#.#.###.#
+#.#.#.............#
+#.#.###.###.#.#####
+..#.......#.#......
+#.###.#.#####.#####
+#.#...#.....#...#.#
+#.###.#.#####.###.#
+#.#...#...#.#.#...#
+###.#.#####.###.#.#
+#...#.....#.....#.#
+#.###.#.#.#.#.#.###
+#...#.#.#...#.#...#
+#########.#########
+
+
+Room "H":
+
+WCbphbQjtGbDgtQhDbh
+QShK9BhWGpDnbQhVKWn
+QN2KQfSKhQHhQhQqFJC
+fQB9VKfKshfdMSDrbQK
+ShrCmVmnmTPSbHndbQh
+fQp9nsFpSQdrPsTrjMQ
+SdnQhbQfSmPbtnDgjhS
+sMdnNcrGqGjTFTPQWhK
+SQKDTckcRcjcTjbWFcP
+FqPhbk2hrpWbDhdPWTc
+WnbTg29TC9RcGjFhmgb
+bWkt2NCQhdqkjckcMsh
+dPSQmCmnDVfmhQvgb9w
+HbfDVKmwbfhHkrpQbhb
+sbhfbfS9wHbhmpHTqJh
+sCWnDPSb29kbSKmCSsp
+KhQbhQsQHCsChQSfSbh
+vhQJTqRCfhfvkbhS9bQ
+bjTPQMhQvpvhvcbNTcP
+
+#########.#########
+#.#...#.#.#...#...#
+#.###.#.#.###.#.#.#
+#.#.#...#.#.....#.#
+#.#.###.#.#.#######
+#.#.#.#.....#.....#
+#.#.#.#####.#.###.#
+#.#.#.#.....#...#.#
+#.#.#.#####.#.###.#
+......#.#.......#..
+#.#.#.#.###.#.#####
+#.#.#.#.....#.....#
+#.#.###.###.#####.#
+#.#.#...#.......#.#
+#####.###.#.#.###.#
+#.....#.#.#.#.#.#.#
+###.###.#####.#.###
+#...#.............#
+#########.#########
+
+
+Room "P":
+
+hbwQphdbQGTpdjThDpQ
+SQSQKfKQwQjrqjcjPSK
+SfSfSfKQKbwQSDQbhNn
+fv2SKNBSKQGJPKQsnhb
+9CKsrCSfHQhmcrG2WGn
+bFVhQNBNBDPKDjQmrcw
+hbGpspfhKSb2fdQbhbQ
+9gwfb9r2f9pHFGcbKsQ
+hPHRTphBSQsndjTQN2h
+cwbhQrTRMKHcqTchbJR
+Q2QbjCQGtqRbfhbhbfS
+QJGpQFTgPSspmrRnNVK
+D2hFcTc2DVhbHQbhtVK
+bhDkgktMKmbhvQDt2Qh
+DpbSfhQb2hWFjQbKsgC
+Q9cPhQjpQhSdjQbKfSK
+QTjTjkCKbNRrctPbSKf
+hQckcPS9BWVdQNCbSfS
+NcjMbcGcrBvGThNPhQb
+
+#########.#########
+#.#.........#.....#
+#.#########.###.###
+#.#.#.#.#.#...#...#
+#.#.#.#.#.###.#.#.#
+#.#.#.#.#.#.#...#.#
+#.#.#.#.#.#.#.#####
+#.#...........#.#.#
+#.#########.###.#.#
+..#.#...#.......#..
+#.#.###.#.#.#.#.#.#
+#.........#.#.#.#.#
+#######.#.#.###.#.#
+#.#...#.#.#...#.#.#
+#.#.#######.#####.#
+#.#.#...#.#...#...#
+#.#.###.#.#####.#.#
+#.............#.#.#
+#########.#########
+
+
+Room "G":
+
+bQhbcjcTpNTphTpdjTh
+KfSQpbhCKQwsbhRFTjh
+sMsQN2QV9t2KhQVWcQb
+SQHhbrC9CQSKfhsFhQS
+HPSbTpKQfbBsPSmbQfK
+swSbcrGRGhfSQfHcnmB
+K9MhjcpKhQfKfHPWT2Q
+mcTwdb9BSNBHRrjPbvb
+bQhfvCbNVhqnNbDcMQh
+knKSQSvwSbSdTbshQSH
+fhKS9FTrFqRJcjFjnNB
+vFBHwdTctVKHcQdcjCK
+WTBQH2QTBSbHTjqcbQf
+KbqkMfhcBmQmwbNcQdP
+fQPsbShkVfb2sFkhQKQ
+bWgqQfW2hbh2SQ9TqJV
+bBfbQnbvbQbB9RTwfKb
+QnKbTjTgjqQHCsbQKhQ
+hTPQjTjFbshbh9Thvjn
+
+#########.#########
+#.#...#.#.#.......#
+#.###.#.#.###.#####
+#.#...#.#.#...#...#
+#.#.###.#.###.#.###
+#.#...#...#.#.....#
+#.#.###.#.#.#.#####
+#.#.#.#.#.#.#.....#
+#.#.#.###.#.#.#####
+..#.#...#.#...#.#..
+#.#.###.#.#.###.#.#
+#.#.........#.....#
+#.#####.#####.#####
+#.................#
+#######.#########.#
+#.#.....#.......#.#
+#.#######.###.###.#
+#...........#...#.#
+#########.#########
+
+
+Room "k":
+
+bdTpQhQhjFwQhQtTkjC
+KbQVKSfbTjBSHhHb9QS
+HbQNrRnQbQnKfQqbWhK
+SQSbcFpKSbQsGcMDGhb
+9FGcTwvBK9JnWjtrjkb
+djwhQSbVfQRQshbQhvQ
+hb2NVHhvGwmcGTkqJQh
+hTGcJGjChfKWQhSfsjM
+btkTPbTrqPfHjPKQvkw
+cMhdCbQhNTJnQhQhQbN
+QWTB9FqrjtRkrGTrFcw
+NnbPbjPDt2bmgcThDCK
+hcjpdtjBhbhVNcTjMQb
+hcwSQKWqwhgFwWTjcQb
+WjGqj2SfSbRpsJjTcCf
+hbg2QBShQhPSK9tcCN2
+bWBfbBHkbDkVmpvQKhS
+mMfShnSHhbKSbNjpmBb
+QhnhbTPNhDMvjhQnQvb
+
+#########.#########
+#...#.........#.#.#
+###.#######.###.#.#
+#...#.#.#.#.#.....#
+###.#.#.#.###.#.###
+#.....#.......#.#.#
+#####.#.#.#######.#
+#.......#.#.......#
+#.#######.#.#####.#
+..#.#...........#..
+###.###.###.#.#.###
+#...#.....#.#.#...#
+###.###.#.#.#.###.#
+#.......#.#.#.#...#
+###.###.#########.#
+#...#.........#...#
+#.#####.#.#.###.###
+#.....#.#.#.#.....#
+#########.#########
+
+
+Room "d":
+
+QbcpbjTcTJkgkgQdQdQ
+vTc2bcTkcVKbQskFbSb
+Qhc2QbwQW2QbQh9hbSf
+fbhSKh2QnbDGrphbBSK
+SvFRPhfhbpKbQbscPSf
+scjrCf92bfHrGjRTQsn
+bhTcVShKSKSbDhbWcRb
+hQhCKN2SfvqGFhQmCQb
+fvjr2DrqnbqgcgVK9hK
+BQtkRPdqgtVbQ2sGbQH
+HbfhKdPfKSNQhBNTjPS
+mpSDBKW2fsjThmgTjkM
+KSQhQfSKb9jkhbmcCmp
+KvwWjVKvkbhqkQmCKhK
+KbPHpKmwQDgBvwSfbdV
+sjhSKfhKWPKNQbQbQMK
+HtwhS9QSmbskgthbTgV
+fKQbRgwQNhQhbsCdc2Q
+bNQbnQ9cTphcjnbQhrh
+
+#########.#########
+#...#.#.#.........#
+#.###.#.###.#######
+#.#.#...#.#.#.....#
+#.#.###.#.#####.###
+#...#.#.#.........#
+#.###.#.#.#########
+#.#.#.............#
+#.#.#.#.#####.#.###
+..#...#.....#.#....
+###.###.#.###.#.###
+#...#...#...#.#...#
+#.#.#####.#.#######
+#.#.#.....#.......#
+###.#.#.#.#.#######
+#...#.#.#.#.......#
+###.#.#.###.###.#.#
+#...#.#...#.#...#.#
+#########.#########
+
+
+Room "B":
+
+QTckTjwDbNjwDtkbQhC
+DjcnDjG2WThfKhbQsjn
+bDjTnhbGRQhVKhWnSDw
+bQbjTFcpmhQqnHGTMKh
+vChcTpQ2KhcJknWjbKh
+bvCQTFwKshQKvcMWhSK
+9crTwb2SKQsGbWcPhSf
+QCWjFcGr2vVhQfbQN2K
+QvMhQwWTRjqFrnvrtRM
+2Qb9jJ2hnhqTcQbTPHt
+K9qTt2SbckRbdTwDT2K
+sg2DVShDT29TqpfbQBS
+KhbhQhDnQnQtVhSDcVf
+ShtjTcPQbtk2vCSQb2b
+QbBQcjgqt2QHpKSDkRp
+QbhQtTVKfSd2hQSbKhS
+9rckPdVfShfHcQhbnd2
+QCbPhVSfvwSvgCQbQMS
+hFcjcPbQb2vbh9FMhcM
+
+#########.#########
+#.#.............#.#
+#.###########.###.#
+#...#...#...#.#.#.#
+#.#####.###.#.#.#.#
+#.#.....#...#...#.#
+#.#####.###.#.###.#
+#.#.#.#.....#.#.#.#
+#.#.#.#####.#.#.#.#
+......#.#.....#.#..
+#####.#.#.#####.#.#
+#.......#.....#...#
+#######.#.#.###.###
+#.........#.#.#...#
+#.#.###.#.#.#.###.#
+#.#.#...#.#...#...#
+#.###.#.###.###.###
+#...#.#.#.....#...#
+#########.#########
+
+
+Room "W":
+
+WbhjtcTjgPQDhQdTcQb
+fbQwQbTcqcRGbfKDcjn
+H2bFjpbwQhbhWFrGbdb
+bfQbQBQVhJhKSDcpQKQ
+bf9Vh2bfbRjrMmbvqGn
+fvCSQBSfhHjhDGtpNcC
+KhvVbrG2SmbDqwKHcpS
+fKhrckTrqrTVSQhmhbQ
+fKbQbPQTBDQfskQHkTb
+rF2vCbTcRrbKQNQbfDT
+hbBQFtTkRcpvwWTQ9Bb
+vtMhcBQVshvhNFhWpsn
+dBQjtVdnNkTtkgc2hbQ
+KfhgVhsgCHhfbHCmTjB
+SfQMKdBKS9bvChQvjbK
+SbWjnQKfstbQbWjTchb
+fQVbgtBSK9gJtFgTcTb
+fQVDBKfbmQfSvQNpDpQ
+hQMhQhvQvwhNjTh9PNn
+
+#########.#########
+#.........#.#.....#
+###########.#.#####
+#.#.....#.#.......#
+#.#####.#.#.#######
+#.#.......#.#...#.#
+#.#####.###.#.###.#
+#...#.............#
+#.#####.#.###.###.#
+..#.....#...#...#..
+#.#.#.###.#.#.#####
+#.#.#.#...#.#.....#
+###.###.###.###.#.#
+#...#.....#...#.#.#
+###.#.#.#.#.#.#.#.#
+#.#.#.#.#.#.#.#.#.#
+#.#.#.#########.#.#
+#...#.........#.#.#
+#########.#########
+
+
+Room "w":
+
+dTthbQjgkrhbQtjchQh
+bhGjFChMHjcPQmjTbvV
+hChktBhtPbhQGqQbhdM
+QBhPhNjnhBfhQJbKSNw
+QGCbdjwbjGFVhRhsqcn
+QTV9MhBbTjT2hHjMvcp
+bTVQTcFpQwhFBmcjcbh
+bhGjTjcRjBbQsFjgctb
+mkjkjCQVQGRrJhbvwQh
+PQhPh2hPbTqCmTGbKbq
+hjTjcFwbhQ2fvgthbhf
+bkjcpbqrGcBbDBvwQG2
+dPdkJjnbgkqQfshbhbB
+hbMQbWtg2SmwK9Qbqc2
+bgjkg2QhKQKfsQdTVQV
+hBbPQbWknDBSHwSQBd2
+dBdTcjBhQbfSfQNbfSf
+KShbhgFtqbfKmthbnfQ
+bNQvjnhn9pQbQvbQcFQ
+
+#########.#########
+#.#.......#.....#.#
+#.#########.#####.#
+#...............#.#
+#.#######.#######.#
+#.#.#.#.#...#.#.#.#
+###.#.#.#.###.#.#.#
+#...#...#.....#...#
+###.#.#.#.#######.#
+......#.........#..
+###.###.#.#########
+#...#...#.......#.#
+###.#####.#.###.#.#
+#...#.....#.#.....#
+#####.#.###.###.#.#
+#.....#...#.#...#.#
+#.#.#########.#.#.#
+#.#...#.......#.#.#
+#########.#########
+
+
+Room "2":
+
+hbQTpQWbQShbWhbQbhb
+NqhQfSKhvGFG2hVHPvV
+bVbBfKfvpQpWMbmGQbS
+hqcGrVSbSQSNpvJjcMS
+hVQbhrFGRBSbSdrTQhK
+WM9rjcjcP9BfSsjbQBS
+hbcTjpQTcjqnsFTbhGV
+bcjcjGcjpQKhSbQWwbB
+WkjgtTgcrVHFR2SKbQK
+VHhbQhPbgqJwSmJRCmR
+KbhghQkg2SfhKfKfShb
+fWtqtkBhKQhD2KhKHjC
+hbShQb9hHhbBSNChfDB
+htVWcjkjGtwSmpbQMQf
+bMbhDtBhc2SKfmgQWt2
+hjktBf9whPQfKSswfSK
+dtMSKQdRQhTnSKSfKQK
+fsQhQdBhbtkcBQKSbd2
+bhQcTnbQTV9QNbQ9bhQ
+
+#########.#########
+#.....#.........#.#
+###.#########.###.#
+#.#.#.#.#.#.....#.#
+#.#.#.#.#.###.###.#
+#.....#.#...#.#.#.#
+###.###.###.#.#.#.#
+#...#.#.#.#.#.....#
+###.#.#.#.#.#.#####
+................#..
+#.###.###.#######.#
+#.#...#.......#...#
+#######.#.#.#.###.#
+#.......#.#.#...#.#
+#####.#.###.#.#.#.#
+#.#...#...#.#.#.#.#
+#.###.#.#####.###.#
+#.....#.#.......#.#
+#########.#########
+
+
+Room "C":
+
+QbhQDhQTjqgjTgjhQhQ
+S9r2KQhbhSHcQNcgqJP
+fhpvBfKN2hvTjchbK9w
+NCfQV9GCSdjQWTjQhQh
+DRrjGChKfSbDFQhbWFh
+KfQTgJqFrqJPQWrnfQh
+QbhgnShbcPmTGJcTnKS
+DctMb2hwbCmTQvThbmP
+SW2WtPDFTRGgTkcwHMQ
+PSQbhbhQcqhKQFhSHgr
+hQhjcFcgjqCvtghSKhb
+NcjCbjTMdMHhbvChmtn
+bwbfWcTcRbmktpsQhHb
+QFGFPDkgrhShKfKhgRC
+QgcTcVbstQbhQS9pShf
+dBdkg2bVmjgFpSQBswK
+bfKQfmpK9bSWBhdVfhf
+dnhbBbSKbTVQHQhbhD2
+hQTjPQnQhknQFjhQcPQ
+
+#########.#########
+#.#.#...#.#...#...#
+#.#.###.#.#.#####.#
+#...#.#.#...#.....#
+#.#.#.#.#####.#####
+#.#.....#.#...#...#
+###.#.###.#.#####.#
+#...#.#...#.#.#.#.#
+#.###.#.###.#.#.#.#
+..#...........#....
+#########.#######.#
+#...........#.....#
+###.#.###.#.###.###
+#...#.#...#.#.....#
+###.#.#.#.#.#####.#
+#...#.#.#.#...#...#
+#####.#.###.#.###.#
+#.....#...#.#...#.#
+#########.#########
+
+
+Room "m":
+
+QhQpQdTQbvCDbhQhQWb
+9BhFrRQdnQfShsGFPSQ
+bKhwQSQsTMf9RMQhWnK
+vGcBSNBSWQfhJQKHrgn
+bhCfShVsGhvwmhSmQvQ
+sTRVNwv2djcMmbNRQdb
+hbMNjBbSsjbQfhbKWGQ
+bhTtTFVfsbdnNJFnmQh
+fQbMbQrVNwsChmTcGQf
+RFwhGcTJkqnmGnWhbhm
+mQfDtgt2KhWRTjPWnSf
+HpSbfhfSNhbsjcgVDG2
+SKNphbnsgQbqThQvrpK
+KHwHpWkVskwHgktgbSh
+bSKQhSfKSQbKQhSHQbh
+hVsTbSKfmkwHgCfmbWM
+WnhbgBSfQSKfbhKHTJw
+stQbBKhbDnQfWj2bWnQ
+b9hQnvQhrthbQhFhvcb
+
+#########.#########
+#.#...#...#.#...#.#
+#.#.###.###.###.#.#
+#.#.#.#...#.......#
+#.#.#.###.###.#####
+#...#.#.#.#.......#
+###.#.#.#.#.###.#.#
+#.............#.#.#
+#########.#######.#
+..#.#.......#...#..
+#.#.#.#.#.###.#####
+#.#.#.#.#.........#
+#.#.#######.#.#####
+#.#.#.......#.#...#
+#.#.###.#.#.#.#.###
+#.#.....#.#.#.....#
+#.###.#.###.#######
+#.#...#...#.......#
+#########.#########
+
+
+Room "T":
+
+hTtcgbQbQSWhbhwDcjQ
+Qjnb2hmnNRMbSbBSQWb
+bQjCNBSbjGh92WnSsJC
+mjcBhVvgchQgBKbHMbQ
+hbgrTFwfhDbhSfvqjTb
+QbPWkwfKsFhbfSDqcjQ
+vTtPSNF2fQhv2s2HkwQ
+hQMhMQkFGRFcPfhSbHB
+vkgtjTMbgRghQqpsCSb
+CQhQbjckVhvjcVhfQsg
+9Twhcjk2mtTghNbvQhf
+QkVQhTMQbSQrTktjQDV
+hnNFwQbcgRkTQhvtwhf
+hkpbFGtk2SNTjTQKswf
+QMfhbhShK9TQdghQbQK
+bkrFGRqC9tgcPQDTQhn
+h2djkBSmbh9thbmbWbh
+d2ShnbQNhQbhQfmcMbB
+QbQhjcjcTRrcGFGcTjP
+
+#########.#########
+#...#.......#.#...#
+#.###########.#.###
+#.#.#.#.#.........#
+#.#.#.#.#.#####.#.#
+#.#...#.#.#...#.#.#
+#.###.#.#.#.###.#.#
+#.......#.....#.#.#
+#.#####.#.#.#.###.#
+..#.#.....#.#...#..
+###.###.#.#########
+#.......#.........#
+#####.#.#.###.#####
+#.#...#.#...#.....#
+#.#################
+#.........#.#.#...#
+#######.#.#.#.#.###
+#.......#.........#
+#########.#########
+
+
+Room "q":
+
+hgTjQbwdgMWcbhDcgch
+bKQhQbVQfb2bh2shNbh
+SKSN2QSQfhKHjrGjcTP
+snfQSNrqGrGrjkCWcbQ
+Nj2sPQwvkQdThQvGTQS
+Qg2KhbVhKdGbDQbkhQB
+b2NrBhBHrPQbmhQVQbf
+hnbt2bVfbDGnHhbsGRn
+djphNcGFRqcTGgMmCSQ
+PbrwhQTjVshWQskMQNG
+QbTGrkTjMHbShQvcjQb
+fbQbpbQgkGjqPdbdjcP
+mqGcrkg2NChRkMDFwdC
+KQhjcVKsCShBvcRpNMQ
+hbjcTPbfSswsThQKDhQ
+WjwbtgtVQfSsjbdJFwS
+KWrgnhSHhQbmwbhmCsB
+SbQVdgBvtChBHrwKhSQ
+hbcPbhQhPShnNbh9hvb
+
+#########.#########
+#.#.#.#...........#
+#.#.#.#######.#####
+#.........#.#.....#
+#######.###.#.#####
+#.....#...#.......#
+#####.###.#.#######
+#.........#.......#
+#.#####.#.#.#######
+..#.....#.......#..
+###########.#.#.#.#
+#...........#.#...#
+###########.#.#.#.#
+#.#.........#.#.#.#
+#.#####.###.###.###
+#.....#.#.....#...#
+#####.#.###.#.###.#
+#.........#.#...#.#
+#########.#########
+
+
+Room "r":
+
+hTjTjwDhdnhwbhdjbQw
+QhcwhFrwmQWrMfmhQhS
+9cw9CbCsnhKQdnHcMSf
+QdFTFj2fQKSKfbHhQmM
+KhbhbTr2KvRPKSshSHp
+HjrGCQh2vtPhmMSdGnh
+hbTgrFTFjVdrGkGFQhb
+bcjMQhQTcBShCNkTjGM
+DTcpNrcTjFBdGQNbdbQ
+Pbh2bDckpQqGcQbQHhm
+brcVNnQ2NgRkgtGFMDM
+bTtrjgtMDBSfSHcTcJp
+QhnhtPshSfhKSsgTChK
+9Tjt2dnhMKhVhSHbNbh
+hcgPSKQcTFpKbVNcThQ
+Dk2bPfDjwQMNQNTcTjB
+QbhWTnQbSQbQdtTjchS
+hTtPbjkrGrRrnvcTkbK
+QcPQjcnbjgFcTjchvQb
+
+#########.#########
+#.#...#...#.......#
+#.#.###.#######.###
+#.#.#.#.#...#.#...#
+#.#.#.#.#.###.#.###
+#.#.#.#.#...#.#.#.#
+#.#.#.#.#.###.#.#.#
+#.#...#...#.......#
+#.###.###.#.#######
+....#.#.#...#......
+#.###.#.#.###.#####
+#.........#.......#
+#.#######.#.#######
+#.#...............#
+#.#.#####.#.#######
+#.#.#.....#.....#.#
+#.#.#########.###.#
+#.#.#.......#.....#
+#########.#########
+
+
+Room "K":
+
+bQjpQCDTbshbtTbWcbQ
+SQhvTVKQhSdhKDQSdTP
+KNFjCKfKHnKbSKDRqhb
+fbChNRPfmb9VvqMQbhK
+Np9VbVbsMWbfQHTQWMS
+hSbFTBNVbshmrGjhHQS
+mqbQpvCN2mjnDgQhSh2
+fhQcBWGpSmbdnbWMShV
+KQjcFVbvGqjrTcPQmhS
+ndjgwQ9jkrkcgjbSmgF
+dMbMmtcjJCSQGtkMhHp
+bdjcBQbtVKvkQKHpbBK
+QbdTPbWBfHC9QfSmQbK
+vgVDjqVhfKHtQfSHjQK
+WnKbd2vpKhfHwbQsgpf
+bhPdBHCQ9QSfNjbhQfK
+WckMQSHtCh2sgtgkQbQ
+fh2hgBKh9QhbSKhvjth
+QbnbMbvTcCQcM9jThNh
+
+#########.#########
+#.....#...#.....#.#
+#####.#.#######.#.#
+#.......#.#.......#
+#######.#.#######.#
+#.#.#.#...#.#.#...#
+#.#.#.#.###.#.###.#
+#...#...#.#...#.#.#
+###.###.#.#.###.#.#
+..#.#.........#....
+#.#.#.###.#########
+#...#.#.........#.#
+#.#.###.#.###.#.#.#
+#.#.#...#.#...#...#
+###.#.#.#.#.#.#####
+#...#.#.#.#.#.....#
+###.#.#####.#.#####
+#...#...#...#.....#
+#########.#########
+
+
+Room "n":
+
+hQCbCWbhbRwQwQhQDjp
+SQBhK9w9tPQhfmFrMbh
+SQNBfbsTnbjVHGcTbSh
+fHjJnKSDjbQrqjcbhfK
+9Pb2hqrnQbhQvCQbKSf
+bQTVQShtPKSNpmnfKmn
+9pQrFBQVhKSbSsjMsnQ
+QFcjcrTVsMHMmGbdnhS
+bhTcjwbSsQmbmbWBhr2
+VhbjpNGrRkRjFTP9jQm
+KNjTrtTkBSHtcgkchQK
+HkTjcMd2fKQmpQmgpsP
+bKDkcT2SKSdBNbQKhQb
+d2QfdgBfKhfscbDJcTP
+fKQVKbSKbhQsTwKHTtC
+fQWBQbVbhHh9ChKHbQS
+HhKskQhQFqhQHQhmkbS
+fDPhShjTgRcPvkhbsQK
+QhbTnhjTMmcjhNTbNhb
+
+#########.#########
+#...#...#.........#
+###.#.#########.###
+#...#.#.......#...#
+###.#.#######.#.#.#
+#.#...#...#.#...#.#
+#.###.###.#.#.#####
+#.................#
+#.#######.#########
+..#...........#....
+#######.#.#.#####.#
+#...#...#.#.....#.#
+###.#######.#.#.#.#
+#...........#.#.#.#
+#########.#.#.#####
+#.........#.#.....#
+###########.###.###
+#.........#...#...#
+#########.#########
+
+
+Room "Q":
+
+WTgctcTphJckcTcTjhQ
+QbBhPbkFtJCskcjThQ2
+hQbhTcnQBhbKmjkjThK
+NGTkjcTjnDc2vbmbQpK
+QjCQbpQtg2DqpbQbcFV
+hbVbQFTBfKfKfsphQTB
+fQSKQgT2ShSQbQvGCQK
+KNRPbBhnKDJCQjcwvGB
+9gnDhQhW2fSKdgjFtpf
+gqTGQbJBSKSQbQdcnvq
+KskgtbhKbhQhbcBhcjV
+KShSbhTPQCDFjTMQhjB
+KfhrQbjwbNPhjtTRgtB
+f9pDtjc2fbhcjnQ2QfS
+bQnbhbCvrGCQbChPQBK
+hQcTcjFwhwfsbvTctVf
+skjcTjTrwvBfQbDCfKS
+hbQjpbhbKhRFrqMbhSK
+hjcTGrFrGkGThvjbQPb
+
+#########.#########
+#.............#...#
+#########.#.#####.#
+#.#.......#...#...#
+#.#######.#.###.###
+#.#.......#...#.#.#
+#.###.#.###.###.#.#
+#...#.#...#.#.....#
+#.#.###.#.###.###.#
+..#.#...#...#...#..
+#.#.###.#.###.#.###
+#.#.#...#.#...#...#
+#####.#.#.#######.#
+#.....#.#.#.....#.#
+#.###.###.#.#####.#
+#.#.#.#...#.#...#.#
+#.#.#.#.###.#.#####
+#.#...#.#.........#
+#########.#########
+
+
+Room "N":
+
+QbwQcwWTcMhbWTjcjbh
+SQrChN2DcQKSHhdcbhf
+NTcFrCfSbQK9JQKbkJP
+hQghQSfKSKfhSQmbf9b
+SQrCSfSfKfSfsPmjGQb
+KQTr29qPHPsMscJbWTn
+9jTwHjBhHQKbmhvcGch
+DhbqnbSKSdnHrkTcjbQ
+mhQnhqR2sRcJChWckgB
+2hgbQPb9BsQhmcJChQ9
+HTRQbQgk2scQbdP9tcb
+sCHtVD2fSvhbhqgwvkQ
+SKfKQSQKmTjrpfKfQNh
+KSbspbDPsctCQbSsJTQ
+KHQKSWMdRQKvgbKSmjb
+hHwbhHQbmhQbhbQbmjh
+DBscwmQdJkQKQsbhJcC
+Kfmpf9pQSbhHGrTpmCQ
+bQbhNhQbPWrGTjhQhNh
+
+#########.#########
+#.......#.#.#.#.#.#
+#####.###.#.#.#.#.#
+#...........#...#.#
+#####.#########.#.#
+#...#.#.#.....#.#.#
+###.#.#.###.###.#.#
+#.#.#...#.#.#.#...#
+#.#.###.#.#.#.###.#
+..#.#.#.#..........
+#.#.#.#.#.#######.#
+#.#...........#...#
+#.#.#.#.#.#.#######
+#.#.#.#.#.#...#...#
+###.###.#.#.###.###
+#.....#.#.#.......#
+#.#.###########.#.#
+#.#.#.........#.#.#
+#########.#########
+
+
+Room "c":
+
+QbcjcTjTjJjpQDjTcTb
+fQwhQCQcgqbvMsjhdQh
+fDnKQvChbSQbhKhW2bS
+HMhfNpNVQbfSmnHnQKf
+KbVSbvtPSh9VHjGTQsP
+KhNrFwHcB9gP9tTcgrw
+HGTjTGPQSQmhDFtwhQh
+HCWjkgTrGqGcGwbhWFC
+bQhW2SbgkJcTpmjTrCb
+pQhnShbnfmkhbvcQhQW
+f9jT2QTcMKsTtgkgVhf
+fbkjPbkjk2vCbSfbNnK
+HtBWcjVDPKb2dBmkjkn
+SfSKdtMvCmpbSfSHb9w
+QfSKfNbhnbQDnbSHTQS
+W2SKfbkcCQjJwQBmTQS
+fhbKfbMbBbhbQbSHkwS
+stQhQhcTqJGQbVhQbKf
+h9QbcTjcMHTjTGjcQbh
+
+#########.#########
+#.....#.........#.#
+###.#.###########.#
+#.#.#.....#.....#.#
+#.#####.###.#####.#
+#.................#
+###.###.#########.#
+#...#.....#.....#.#
+#.#.###.###.###.###
+..#.#.........#....
+#########.#######.#
+#...........#.....#
+#.#.#.###.#########
+#.#.#.#...........#
+#.#.#.#.#.#####.#.#
+#.#.#.#.#.....#.#.#
+###.#.#.###########
+#...#.#.#.........#
+#########.#########
+
+
+Room "M":
+
+hjTkjTcTcFpbhbWjQhb
+QjgFbQwhQb9BSKmhbv2
+bpKQTwfvBNwNRrFw9c2
+WRPhQv2brjrCKbQhbTB
+QbhmGcRQhQhBfsndQbK
+QbHMhCvwvFCsJRTMbSf
+NFPbQFjFChr2hbQhKfK
+QjkGjwQjGpbGthKS9VS
+QbPbQrcTcBQWnbmGbHV
+FwQ9jChWtJqRjJGtpQs
+bmJjc29MhbKHpvCbsCf
+fQhbjRTkgkVKsbmCQhf
+vTcjcJCShfKSHChQhtV
+hbjphMKvpbSKQHjgQKf
+KQjVhcJhSb2SWJwNhQK
+HcjRgt2dnh2SKSNhbQM
+bQT2QSbShk2fKvgt2Dh
+bcgBhnbMhbSbHhfS9Fb
+hcPQbTjcrpNhbhMvTjb
+
+#########.#########
+#.#...#.......#.#.#
+#.###.#######.#.#.#
+#.#...#.#.....#.#.#
+#.###.#.#####.#.#.#
+#.#.#.#.#.#.#.#...#
+#.#.#.#.#.#.#.#.###
+#.#...#.......#.#.#
+#.###.#####.###.#.#
+..........#...#....
+###.###.###.#######
+#...#.........#...#
+#.#####.###.###.###
+#.#.......#.......#
+#.#.###.#.###.###.#
+#.#.#...#...#...#.#
+###########.#.###.#
+#.........#.#.#...#
+#########.#########
+
+
+Room "f":
+
+WcjpbDhQw9jtbQhkcjQ
+ShcrBKDQmhbqcPhShbh
+hbhjrFVDPhwscQK9VKS
+dGTcjCKmhQSHTjrjPvB
+hQTjcVv2bvBHjhbtcpf
+bghbTFpfHbsPdhbMQJV
+bSQktcBNRQHTBWhbcPS
+mMQbhQrjJbKhvPbQbQf
+sQ9jcjtTVDqnDQSK9qn
+FphcTcBhJnHTFj2Ntrk
+DFQbTcPbqQNcjbhdPD2
+KQkcjTkcRjghWcbHQfS
+HCbWjwfQsQmjRjhSWVK
+fKbnDGMHqwSb2DCSfhS
+fShT2WTPSbQhqBbQ9Cb
+fKbCbSdgGwbgVHtbdrC
+KbhFcMQmwKDVbSNpvpQ
+SdctcTjBKbSfDJbNbvp
+hQhMbcTnQWPQbNcTjbh
+
+#########.#########
+#...#...#.#.....#.#
+###.###.#.#####.#.#
+#.#.#.#...#.#.#...#
+#.#.#.#.###.#.###.#
+#...#...#.#...#.#.#
+#.#####.#.#.###.#.#
+#.#.....#.#.....#.#
+#.#####.#.#.#####.#
+..#.........#.#....
+#.#######.#.#.###.#
+#.#.......#.....#.#
+#.#####.#.#.#######
+#...#...#.#.......#
+#.###.#####.#.#####
+#...#...#...#.....#
+#.###.#.#####.#.###
+#.#...#.#.....#...#
+#########.#########
+
+
+Room "j":
+
+bQcpbQgTjJgQWjTQbkQ
+NcjBHbhbhPmpSWbdbHh
+QTjGrCQVhTPbmFhHTMQ
+bQhbp9kFQDCWFQhSdjn
+fNGcFTJQbhSKDhKSshQ
+KhphtcGwHbKmGQKSHbK
+9jGwbhp92QKSDjFGrcn
+btTJTjFTBfKSHTbQhbh
+bMhnQbQtrGRMHTbfsrP
+cjwbKvcnQhqT2bhSHQD
+QTqGrCbhvjRwmGrFMbf
+QcMdjFGFTtPKNTctjVf
+WTwQdktctJC9gwQMdJM
+QbRTBhShVSNChsgCSHw
+hTnQGphWVhDRwfQbSKQ
+QgTgtPbMhQbfbvQhVmQ
+Q2WnbhQjcVQ9TcjQbsp
+DMSbgrjwbJqkCdTcCbf
+bQnQMQcFjVhbNGjhQbP
+
+#########.#########
+#...........#.....#
+#######.#####.#####
+#.#...............#
+#.#################
+#.......#...#.....#
+#.#####.#.###.#####
+#.#.....#.........#
+#.#####.#.#########
+..#.#.#.......#.#..
+###.#.###.#####.#.#
+#.#...#.......#.#.#
+#.#.###.#.#####.#.#
+#.......#.........#
+###.###.###########
+#.....#...........#
+#.#.#.#########.#.#
+#.#.#.#.......#.#.#
+#########.#########
+
+
+Room "S":
+
+WTjTphwhWnWkpbhcpQw
+hQgcVQBvJbhbv2hQsbK
+hQnbFCSdMbpQbmrGPbf
+9cjcpKfKhCSKSKbhbmV
+QbhjGF2SbfNBKfmnKQS
+mFcjcpKv2sbfsMKhShS
+bQTjcF2hBSQfKQRPfKS
+bhQTgjRhSHMHMbmjPmn
+HnQhnhrwNBhKhmFQbGw
+nQGkTChJjJRFGJgCWps
+htgnh2dMdnmTwhfShN2
+QPbhTqBdqpvQfdBQbtV
+QbpDtBSQSNgQfKSQk2S
+Htq2hQvbhQJphQspKhf
+SKQbhQcjtj2mcCKQfbV
+QbhcJkcTVhBbQ2sQhd2
+bQctPsCdJpHwQnHhb2f
+mtgRQfhKbhfbQTVQpQS
+bhQbhnbFjCNTbhPhGjM
+
+#########.#########
+#.......#.#.#.#...#
+#######.#.#.#.###.#
+#.....#.#...#.#...#
+#####.#.###.#.#.###
+#.#.#.#...#.#.#.#.#
+#.#.#.#.###.#.#.#.#
+#.#.....#.#.#...#.#
+#.#####.#.#.#.###.#
+..#.............#..
+#.#.#.###.###.###.#
+#.#.#.#.....#.#...#
+#.#.#.#.###.#.#.#.#
+#.#.#.#.#...#.#.#.#
+#.#.#.###.###.###.#
+#.#.#...#.#...#.#.#
+###.#.#######.#.#.#
+#...#.....#...#...#
+#########.#########
+
+
+Room "J":
+
+hQbcTCbhQShwQgbDckQ
+fSbQbSfvJGbSbfDPbQb
+Sf9rFrBhshWqMKSWGTM
+fShQpbrVvc2hQBmGhQC
+H2NTGCQHQhVQb9RtQDB
+bsbhb29VhbfNqQfbhfb
+bVhBbfQNG2sQKhmTqVh
+bSQfKvVbhfmjPHGCKs2
+SKNrFjVNF2KbtRQbQbS
+JMhQbQShgrRbK9cQhQ9
+fDRGJRJTnbqbmgjtRPb
+vnfQnQfDtcJtP9QbvTn
+QTJCQjBQfhMHhbhWjcb
+dj2Qht2QVdkJcFRFTgb
+fD2dTPbD2bKHcQ9TbsQ
+SKQbdTcVvpKsbDcghQb
+QSbcBWgnDPS9kJwHbdn
+WMQkVKhDJhmQKfKvjRw
+hQjnbQbPNpvbhQvTbhb
+
+#########.#########
+#.#.......#...#.#.#
+#.#######.#.###.#.#
+#...........#.#.#.#
+#.#.#.#####.#.#.#.#
+#.#.#...#.....#...#
+###########.###.#.#
+#.....#...#.#...#.#
+#####.###.#.#.###.#
+..#.#...#.......#..
+#.#.#.#####.#######
+#.............#...#
+###########.###.###
+#.#.............#.#
+#.###.#.###.#####.#
+#.#...#.#.....#...#
+#.###.#.#####.#.#.#
+#.....#.#.......#.#
+#########.#########
+
+
+Room "b":
+
+djTwhjcjgRQWhbdjTcw
+QbcFTjcgBHTJcGrcgbh
+QhpbjgcVSswmTktCvjQ
+KQrcTMhVfSb9QhQ9hbQ
+NcgTjcCbKfdQhbpbQKS
+Dg2bgtRtBNPQGCvF2HP
+bQhdnbKhmTbdcVhbBmh
+QhcPWtMQHjbKDG2b2fb
+HtchfhbBHghQhbrcJFV
+BHcQhbcqn9QWgtjTPWJ
+SstCbTjRtTwQbQdgcVQ
+SfKQbWT2Kh9ghb2bWqC
+SKvpNnQMbsbhQb2hPSf
+QHbQDcTpbfhQSQhQkMf
+hRQbMQjRGPHGPSbTFwf
+bnbwhwhBdhKDbHhdgBf
+bjTVQRjJRgMKdqQhSKf
+bhTGtGwbQmjFMHcQhbK
+9cTjPbnbcqcjQNTjbQn
+
+#########.#########
+#.#...........#.#.#
+#.###.#.#.#####.#.#
+#.#.#.#.#.....#...#
+#.#.###.#.#.#####.#
+#.#...#.#.#...#.#.#
+#.###.###.#####.#.#
+#.......#...#.#.#.#
+#.###.#.#.###.#.#.#
+....#.#.#.#...#.#..
+#.#.#.#######.#.#.#
+#.#.#.#.#.........#
+#.#.###.###.#####.#
+#.#...#.....#.....#
+#.#######.#####.#.#
+#.....#...#.....#.#
+#.###############.#
+#...#...........#.#
+#########.#########
